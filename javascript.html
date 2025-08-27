@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JavaScript — Examples</title>
+  <link href="bootstrap.min nin.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ 
+  
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"> <img src="image.png" height="35px" width="35px" ></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu6">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="navMenu6">
+        <ul class="navbar-nav ms-auto bg-dark ">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+   
+      <div class="container my-5">
+      <div class="mb-4 p-3 bg-light rounded">
+        <h3 class="text-primary">What is JavaScript?</h3>
+        <p>JavaScript is a programming language that adds interactivity to websites. While HTML creates structure and CSS handles styling, JavaScript makes web pages dynamic.</p>
+        <div class="alert alert-info">
+          <strong>Simple Analogy:</strong> If a website were a car, HTML would be the frame, CSS the paint job, and JavaScript the engine that makes it move.
+        </div>
+      </div>
+
+      <!-- Why JavaScript Matters -->
+      <div class="row mb-4">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-header bg-primary text-white">
+              <h4><i class="bi bi-lightbulb"></i> Why JavaScript is Essential</h4>
+            </div>
+            <div class="card-body">
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item">Makes websites respond to user actions</li>
+                <li class="list-group-item">Updates content without page reloads</li>
+                <li class="list-group-item">Validates forms before submission</li>
+                <li class="list-group-item">Creates animations and visual effects</li>
+                <li class="list-group-item">Works with APIs to fetch data</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-header bg-success text-white">
+              <h4><i class="bi bi-gear"></i> How JavaScript Works</h4>
+            </div>
+            <div class="card-body">
+              <ol class="list-group list-group-numbered">
+                <li class="list-group-item">Browser loads HTML/CSS</li>
+                <li class="list-group-item">JavaScript engine executes scripts</li>
+                <li class="list-group-item">Listens for events (clicks, typing)</li>
+                <li class="list-group-item">Modifies page content dynamically</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Concepts -->
+      <div class="mb-4">
+        <h3 class="text-primary"><i class="bi bi-puzzle"></i> Key JavaScript Concepts</h3>
+        <div class="row">
+          
+          <!-- Variables -->
+          <div class="col-md-4 mb-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Variables</h5>
+                <p>Containers for storing data values</p>
+                <pre class="bg-dark p-2 rounded"><code>let message = "Hello World";
+const pi = 3.14;
+var count = 0;</code></pre>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Functions -->
+          <div class="col-md-4 mb-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Functions</h5>
+                <p>Reusable blocks of code</p>
+                <pre class="bg-dark p-2 rounded"><code>function greet(name) {
+  return "Hello " + name;
+}</code></pre>
+              </div>
+            </div>
+          </div>
+          
+          <!-- DOM Manipulation -->
+          <div class="col-md-4 mb-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">DOM Manipulation</h5>
+                <p>Changing webpage content</p>
+                <pre class="bg-dark p-2 rounded"><code>document.getElementById("demo")
+  .innerHTML = "New content!";</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+     
+      <!-- JavaScript in Full Stack -->
+      <div class="p-3 bg-info bg-opacity-10 rounded container my-5">
+        <h3 class="text-primary"><i class="bi bi-diagram-3"></i> JavaScript in Full Stack Development</h3>
+        <p>JavaScript isn't just for browsers - it's used everywhere in modern web development:</p>
+        <ul>
+          <li><strong>Frontend:</strong> React, Angular, Vue.js frameworks</li>
+          <li><strong>Backend:</strong> Node.js for server-side programming</li>
+          <li><strong>Mobile:</strong> React Native for cross-platform apps</li>
+          <li><strong>Databases:</strong> MongoDB uses JavaScript-like syntax</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+  <main class="container my-5">
+    <h1>JavaScript — Interactive Examples</h1>
+
+    <section class="example-box">
+      <h3>1) Click Counter </h3>
+     
+      <h1>Counter</h1>
+      <label id="counterLabel">0</label><br>
+      <div class="d-flex align-items-center gap-3">
+       <button id="incrementButton" class="button">Increase</button>
+       <button id="ResetButton" class="button">Reset</button>
+       <button id="decrementButton" class="button">decrease</button>
+       </div>
+    </section>
+     <br>
+    <section class="example-box mt-4">
+      <h3>2) Simple Form Validation</h3>
+      <form id="contactForm" novalidate>
+        <div class="mb-3">
+          <label for="name" class="form-label">Name *</label>
+          <input id="name" class="form-control" required />
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email *</label>
+          <input id="email" type="email" class="form-control" required />
+          <div class="invalid-feedback">Please enter a valid email.</div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send</button>
+        <div id="formMessage" class="mt-2" role="status"></div>
+      </form>
+    </section>
+   
+    <br>
+    <!-- 4) Dynamic List -->
+    <section class="example-box">
+      <h3>4) Add Items to a List</h3>
+      <div class="input-group mb-3">
+        <input type="text" id="itemInput" class="form-control" placeholder="Enter item">
+        <button id="addItemBtn" class="btn btn-success">Add</button>
+      </div>
+      <ul id="itemList" class="list-group"></ul>
+    </section>
+     
+      <br>
+        
+        <section class="example-box">
+          <h2>Greeting example </h2>
+          <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="mb-3">
+              <label class="form-label">Enter your name:</label>
+              <input type="text" id="nameInput" class="form-control">
+            </div>
+            <button onclick="greetUser()" class="btn btn-primary">Greet Me</button>
+          </div>
+          <div class="col-md-6">
+            <div id="greetingOutput" class="p-3 bg-white border rounded">
+           
+            </div>
+          </div>
+        </div>
+        </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 hover-text">© 2025 My ePortfolio</footer>
+
+  
+
+  
+
+  
+ 
+<script src="note.js"></script>
+ 
+</body>
+</html>

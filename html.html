@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HTML — Example & Explanation</title>
+  <link href="bootstrap.min nin.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="image.png" height="35px" width="35px" ></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu3">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu3">
+        <ul class="navbar-nav ms-auto bg-dark">
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1>HTML — Basic Example</h1>
+    <p class="lead">HTML provides structure and content of a web page using semantic elements.</p>
+   
+
+  <h2><i class="bi bi-file-earmark-code"></i> Why We Use HTML</h2>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Core Purposes</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <strong>Structural Foundation</strong> - Creates the skeleton of all web pages
+            </li>
+            <li class="list-group-item">
+              <strong>Content Organization</strong> - Uses semantic tags (<code>&lt;header&gt;</code>, <code>&lt;section&gt;</code>) for logical structure
+            </li>
+            <li class="list-group-item">
+              <strong>Universal Compatibility</strong> - Supported by all browsers and devices
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-md-6">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Key Features</h5>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">
+              <strong>Hyperlinks</strong> (<code>&lt;a&gt;</code>) - Connects web documents
+            </li>
+            <li class="list-group-item">
+              <strong>Forms</strong> (<code>&lt;form&gt;</code>) - Enables user data collection
+            </li>
+            <li class="list-group-item">
+              <strong>Multimedia</strong> (<code>&lt;img&gt;</code>, <code>&lt;video&gt;</code>) - Embeds rich content
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+<br>
+  <div class="mt-4">
+    <div class="card bg-light">
+      <div class="card-body">
+        <h5>HTML's Role in Full Stack Development</h5>
+        <div class="row text-center">
+          <div class="col-md-3">
+            <i class="bi bi-filetype-html fs-1 text-primary"></i>
+            <p>Base Structure</p>
+          </div>
+          <div class="col-md-3">
+            <i class="bi bi-filetype-css fs-1 text-danger"></i>
+            <p>+ CSS Styling</p>
+          </div>
+          <div class="col-md-3">
+            <i class="bi bi-filetype-js fs-1 text-warning"></i>
+            <p>+ JavaScript</p>
+          </div>
+          <div class="col-md-3">
+            <i class="bi bi-database fs-1 text-success"></i>
+            <p>+ Backend Integration</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <br><br>
+       <!-- Accessibility Section -->
+    <div class="example-box">
+      <h3 class="example-header"><i class="bi bi-universal-access"></i> HTML Accessibility</h3>
+      <p>Make your HTML accessible to all users:</p>
+      <ul>
+        <li>Always use <code>alt</code> attributes for images</li>
+        <li>Use proper heading hierarchy (<code>h1</code> to <code>h6</code>)</li>
+        <li>Add <code>lang</code> attribute to the <code>html</code> tag</li>
+        <li>Use semantic elements (<code>nav</code>, <code>main</code>, <code>footer</code>)</li>
+        <li>Ensure form elements have associated <code>label</code> tags</li>
+      </ul>
+    </div><br><br>
+<section class="example-box">
+   <!-- Example 1: Basic Page Structure -->
+    <div class="example-box">
+      <h3 class="example-header">1. Basic Page Structure</h3>
+      <p>Every HTML document needs this fundamental structure:</p>
+      
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;!-- Content goes here --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      
+      <div class="alert alert-info mt-3">
+        <strong>Key Points:</strong> The DOCTYPE declaration tells browsers this is HTML5. The <code>lang</code> attribute helps screen readers.
+      </div>
+    </div><br><br>
+<!-- Example 2: Semantic Layout -->
+    <div class="example-box">
+      <h3 class="example-header">2. Semantic Page Layout</h3>
+      <p>Modern HTML uses semantic elements for better structure:</p>
+      
+      <pre><code>&lt;header&gt;
+  &lt;h1&gt;Website Header&lt;/h1&gt;
+  &lt;nav&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;a href="#"&gt;Home&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;a href="#"&gt;About&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+  &lt;article&gt;
+    &lt;h2&gt;Article Title&lt;/h2&gt;
+    &lt;p&gt;Article content...&lt;/p&gt;
+  &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+  &lt;p&gt;Copyright information&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+      
+      <div class="live-demo">
+        <h4>Live Demo:</h4>
+        <header style="background-color: #f0f0f0; padding: 10px; margin-bottom: 10px;">
+          <h4 style="margin: 0;">Website Header</h4>
+          <nav>
+            <ul style="list-style: none; padding: 0; display: flex; gap: 15px;">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About</a></li>
+            </ul>
+          </nav>
+        </header>
+        <main style="margin-bottom: 10px;">
+          <article style="background-color: #f8f9fa; padding: 10px;">
+            <h5 style="margin-top: 0;">Article Title</h5>
+            <p style="margin-bottom: 0;">Article content...</p>
+          </article>
+        </main>
+        <footer style="background-color: #f0f0f0; padding: 10px;">
+          <p style="margin: 0;">Copyright information</p>
+        </footer>
+      </div>
+    </div><br><br>
+      <!-- Example 3: Forms -->
+    <div class="example-box">
+      <h3 class="example-header">3. HTML Forms</h3>
+      <p>Forms collect user input and send it to servers:</p>
+      
+      <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;div&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" required&gt;
+  &lt;/div&gt;
+  
+  &lt;div&gt;
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" required&gt;
+  &lt;/div&gt;
+  
+  &lt;div&gt;
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message"&gt;&lt;/textarea&gt;
+  &lt;/div&gt;
+  
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      
+      <div class="live-demo">
+        <h4>Live Demo:</h4>
+        <form style="max-width: 500px;">
+          <div class="mb-3">
+            <label for="demo-name" class="form-label">Name:</label>
+            <input type="text" class="form-control" id="demo-name" required>
+          </div>
+          <div class="mb-3">
+            <label for="demo-email" class="form-label">Email:</label>
+            <input type="email" class="form-control" id="demo-email" required>
+          </div>
+          <div class="mb-3">
+            <label for="demo-message" class="form-label">Message:</label>
+            <textarea class="form-control" id="demo-message" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </div>
+    </div><br><br>
+        <!-- Example 4: Multimedia -->
+    <div class="example-box">
+      <h3 class="example-header">4. Multimedia Elements</h3>
+      <p>HTML can embed images, audio, and video:</p>
+      
+      <pre><code>&lt;!-- Image with alt text for accessibility --&gt;
+&lt;img src="photo.jpg" alt="Beautiful landscape" width="400"&gt;
+
+&lt;!-- Audio player --&gt;
+&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+  Your browser does not support audio.
+&lt;/audio&gt;
+
+&lt;!-- Video player --&gt;
+&lt;video width="400" controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  Your browser does not support video.
+&lt;/video&gt;</code></pre>
+      
+      <div class="live-demo">
+        <h4>Live Demo:</h4>
+        <div class="row">
+          <div class="col-md-4">
+            <h5>Image</h5>
+            <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQAyQMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAADBAUGAAECBwj/xAA/EAACAQMDAgQDBQUGBQUAAAABAgMABBEFEiExQRMiUWEGcZEUMoGhsRUjQlLRkpPB4fDxB0NTVGIWJHKCov/EABkBAAMBAQEAAAAAAAAAAAAAAAABAgMEBf/EACIRAAICAgIDAAMBAAAAAAAAAAABAhESIQMxBEFRFDJCE//aAAwDAQACEQMRAD8ArGK3tom2sxXvnh0CxWEUTFZtoAHis20TbWbaAA7azbRdtZtoAFitFaKVrW2gARFc7aNtPpXJWgAJFc4o23mtFaQAcVztoxWtbaBAcVoii4rRFAASK0RRitckUABxWsUUrWsUACxXJFFxWsUkAu61xtphlrnbTGixba3sou2thaCgO2s20bbWbaLCgBWsC0xsrWzNFi0M2eg6peqr21jK6MMhsYBHzpa+066sJmivIHicc8+lWDSvinUNOtFtovDaNRhd4+7TNpqF/rF2GvbQXlsDzGEwB+Nc75JxdtKjoXHCS09lMK4NEt7aW5kEUCb3PbNW3U9Jjlg3wactuinzNGSzEencU58OwLa3kMMWkyu7/wAVw2MDu2AAD9aUvJWNoI+O26ZCr8H3SeEt0+yWVsCPHTjOSfTioXUdNuNPneKdUO043RvuX616Vq8tkk7m90e9uHGV8cJkMPnkcVCLeaJLPLCunuI5Vx4U7bfN7YJNYQ8mf9I2n48f5KFtrkrVo1r4Vu7R5preIfZ1AIjMm5wPoKrjoyOVZSrDqpGCK7YckZq4nHOEoOmAK1rFGK1yRVEAdta20XFaxQALbXJFGxXJWgARFcYo5WuStAAcVoii4rkrQFAiK1tou2tbaALJtrYWu9tdBTzxUlgwtdRwvK4SNGdj0VRyal9F0OfUy0hR1tl6yBep9BUnpVqzXjG3jjiRd+2TB5OcLnGemRWM+dRNuPhchGx+GZ3KtdAorLuEf/jzyT0H61L2nwtaL4iy26XLK2MC4bj27VLaRpzRJLGZFaWNxEd2GwnU8du5x/lQJjcm/wA2oCxqNxj6En0ODyT/AIVxy5uST7OuPFBLoSTRVtyRHpEDZPBLK+Pqc1NWNtKCEk8NAAPKpHlHyxRIZbyZ3UWTphch3IIz6da0J5JZPCIVHGN6hCSBn5Vk5yfZoopdFUv7S7upmf7RPLG8jBQzdMHuOlSto2oabp8l877ysYijhfjgc9aaltZUttuxmGW4SM8c8Bf60aXT7+70S0g+zNFMqjKMFx1wcjI7c++aHLQJOyrWWsahcxrLdTysQ7M25gF2k9v0qEv5nvd85HgyBx5kBxjIGc+tXb9lqLqVDd+PNAoUQoQAoCgdMcHI/CkprDUZyY937lid+5VI5XpjHP8AnVqSRDi2IazqN/b/APtlkIi2jd0Z/wAT/rvS0UU2rW/hNBJdEzqsmEyU6c7uvQ/Lipu1+FFBVrmeQttAc54xj8+KsGmfYbaFmtIwkcXAIU5Le/HJo/0S/UeDf7Hkuq6e+n3stu6Om08B+oHbNIkDpXruoW9lrjSJd2btFHHw5Qoc+gJ5rzvXtFk0u5UbHEUih0DkEj1HFdnDzqWn2cnNwOLtELiuStG21orXSczQErXOKPtrnbQFASK5K0xtrnbQAArXOymSh9K14ZPY/SgVCpFZtpkxEdQRWvD9qLHRdLP4f1K6cBbdogf4phs/XmrTpXwZZgLJeO04Ho21c/Ic/nVihtRGvmk3++aye9t4ZVhLNLMoBMEQLMAehIHQe5xXlT8icz04cEI7OpLeG2tPDtylvGq9eFCKKqF7rmk2lm0OnzLNK5ZxJEM4OcH8Og4470lqMup63fXq63cw6ZY2oLYdiF2HpxnDHj88U5YaJpEdhAbC9M9u+2TeqhjKnXGewPH0FZ67Zo/iBXMdxptxaava3UhN2m17VRuLxlck45ycAkf54qcezg1HTxLp14zAcF1+8DjoR2P0qNfUbASXWZ/FvDFsht3wgUHHA+g+lSmg6SdOd5tMujJb3QBaJlJCsvHB/hPsR27dhvQImdJtJbLTUhnfe4zlj35rcYto52kRAZnAUv34oplEpKOHU+hwKEbVFYHxDtByFA6msyqGWcJ5eC/XGa2z+Rmc7VHJJPQVwiY5IzS+uZ/ZN1CkoilkiZI39GIwP1oXYzyvWdVt7jW7y902Z1j8TiXpk9CRjtVr+GLuC/t2VS4uIyPED8tz3z6VSbnTpLUCC4Rkwf4s8+9F068ksp1uIi2VIz2LgHoa6XHKOjnjLGWz1HYS3lPtiillEQGPu9Bjp71FWM8eoWwmgud8Z4KrkYPoeetH8LwoCMsAevNc7RudXt6Io2WFFkZWC/eAx6n86qGv299dapFdxIqugGMc4IOQffr+VWiHTozMWBYgnOAeM019kiEikxgkdzzTjLHYmslRQNV+HL5Y47iO2knLriRYos7CPl2PyqCuLWS3IE9tLESM4kQr+or2ZdwHBINdGNZARKAwPZxmuiPlNdmEvGT6PECq/wAlaMadNvNe0DSNMDM32G3LMME+GKh9S+D9Huh+6ie2k6Bojx+IPFax8uL7RlLxZLpnlxRP5a1sXuma9Mt/gbSvB2SG5aQ/80yYP0xj9ajrr4BlQsbK9R/RZUKn6irXk8b9kvx5oo4XH3IxWMJmGMYHsKt0fwpqcRw1sj+4kGP1p2H4Qv5D51ii+bZ/Sh+RFDXDJlBNvMw89c/ZG9DXoo+CZGIBuYie5waJ/wChT/3UP9g0fkxH+OyWfSZLrSYoIJWjMxUyysxDKuOg96k7Swit4wI1EYOAzE+ZyOmT3rz2X/iBBr9o0tpcT2p2jNuNokx3wxOCfl61F6bq89mtvcXVgs9yZnZUn1HLooGfu46CvPps7LLh8f2sl8bKEXdlBaklJWnTcytwQU9+o6+9QunR/seJbVrxmsWZnWcMAYzyc5xgqfr70/ffE2lLoNhNIkN3cTHebdZA+ORnk8HBIGSAMmuo77SviOxjt5FeKeNtxsZW529OexBB4+dNP0DVjgsbW5sjJPLDeRNyJtoA284wwJzUXo8d/p9xdjTdQjuAFyAwI+Sv2xjjI9qeT4XiintprS8uVto9yizO3wuc/e43H6mkteW90qxkOnWJYlhvS1bO3PUhe/8ASmn6sTQyvxVBeyzRCGZLmCTw5o1ydjYz25x71K2+pSwLuTLEdmfI+nX9Kr2h6MdVsYL0qLabeQ06whZSV4AII83p2qbOlzRNlysztwZNpTJ+XNJ0CsHqnxu9hZyMbRI7hSo88vlwxADAdT8vzNI6B8SG+lU36y3EzSMqGNN2BjPyx/SobVxKurw6fq8KfZZ38JJANw3MDtxnvnqOOKgwttaXd3YWWpF7lQyBImKLIOmPNgeo4PatFGLVEtuy8fFHxNp9pbCxltBM8o3PG8gTYvY555z6VSVvI5iXgPkH/LLbsfjgVGXNlNauX1q2YSv5izsCT2GQOvt8vxpUNFGvjwW7RuDtwwxgfWtIRxRnJ2WXTNTubC5WW0crn7y9n+Yq76V8Q2urwuilUuUG5493QevuK8hupt9lHdiBVZHG9euPnXVhqEtle299ZqxZeqIODn+E+xpTipDhKj3S1ncwL+6wxODnsP8AamgXOCUAPYCoWzuIy8dwBgXcQZQP5tucZ+VSrTlYHmclFAwAfx5rma2b9oYU8fKutwx1qE0W8ubpDM0hcMzAKV6DOPWtabqM90ZnKlgs5RVzjA7Z+tKgJmWVIlZpGCqvJ59OtR/7YtN3lkBcjO3vjHpUZ8U6lPbIsIRI/GB8zc5HtzRPhKT7VaSGYEmLC7uncnH6fWqxpWxXbokdKvLiXx2nRVRZNvAbPtxUmewIwaj7Ax3Et3FGw2g7CV9RkH9K1DcpAws3Z5HQbfGxwccfMfjUsok0xwcj0FdM+TtHegw7ZHkGVYLxgHODTEcQHnbt39KAMACIWY4A9aF46fzUvqtyI0BLBVC7vnUN+1I/52+lNKwPmKKRkJXHlPVW6VO6XcWOBHdkoONpjQcn3bqKgV5yDuPzoi4JA6DPWmwLwLiK5hKRosVrG+UK8bsnp+FbmutsOxGZAeioxGBnqcdOcVVLeeeEbVPlH8PUVM6RLHNtjU7XBLSBjyfQD1qGUi8/D3xvc2GYNdElxbuPJMijeGHqMjP603qfxvbXiwtaJKhMeX/e+HIo7qcHvx34qi3imfO0+VOeaRDbvvDPpinFiaPU7H4kW/t5rjS5Z4ZhnKM+9cgZ5GfnyPaqXq3xZrF5dQ3AnaC4tgxjaBzjJ4OVORjGeMVBKZIWMkEjKSCpKsQSD1HyrlZBISCdpHJYnGDVWKi76f8AGL6pbfs/W7GKZZB5nEWQT/5DIx8xUddWVvZyy3aYnaNx9njZvux/y9MgEFh0HUGoW2v18TF4u9D1dAM1IGS1hgX7PM80eUDZyM4565DDnOOP1oyaFSJK7hW4jSaGKK3LtubxwFViUUMh78Z/x71HXVr4Z/cNJsbLAlBt49xn8wKFf37ykx2xmW26Kk0nidevXt1rdxrckkHgLbW8UPHliynTvVR5GhS40zuGQxXZyGKSYDN/D8/SmjDGpPhooDdQBgGoSK8SB2eFSUP3k9P/AI+lPxavbfZsysVIOMYJIrdSTMHBotmi621rHFZTyDwlcGAsMlG4G0n+U1fbrdPpT3ispAjDoNvOe+T6Yrx231C2lffHIrA+Vwe3vz9Ku2gfE8X2aLTNRaSOMEhbhTwQTnDflyKicPaLhP0y3ac4isUKIzMT5QOgz3JpBJ2hilghjG9Zo1YMMDkjoe9SaSJa6M7Ou6NIixU8g4GRUdoFj9gsFa5YeLczBySOdzf7VgakX8QaXc6jewkzumYvuseBz246VN6Ppi6VoknAkk5YEdC3Qf4fSuNQiuJ9ZEjALAqCNAnJPJOfbrUxNtXT2UruwOBg9aeWqCt2RegQ+F4giyAy9R6+ufWnb9VtmhNvCXk6FVPL4Bxk/wCutZZmeNP3kaqVHTI+mKM08cQluJZFCRjzMO1TexhLVZFgUyhI5G8zgNkA/PvXbOZHEY+4OWNQ82tedo9mCrDYobl+owT655+tOW5khRI5CWeQb5HPRR/tQAvr9o1zjdKRFxwvBPXqf9dKr37Es/U/2zRPir4iW2d40dwEiBAUYLnPv0Hv/tVA/wDVtz/3P/7NaR0SzzFo8cqce2eDXBDfwhlI7f0o4DdSCD8q0QGG0jg/lUWVQSK5yo4y46rimVmR8MvB6jnBFJ+Hkfew44DUVbadQZEUt6jIGfrSex2Tdtqe6MRT/wBsdT86aMSeHu3A5547VWmzkB/LIPfmmILiZCqkn0x1BpNDsmSEHTigvAjMWO7zDBHNBjuDNIu7CFeqnvTBwDheo64oGDW1xkAgYWuUleMBkOTR2k2jP+FDzG/PO724NFiZpLvzdyO3qK2wy25Gz7Z4JrnwxIRyeOPettDsYNgqfWqsQs08isTLkEEdO9ci8IkYHG09wOBTsiiZcSrux/F3pGSzdASpyPlVpolpjUZT78bAfzDsw9KmLO8hCiIeXjof9c1XYIZFcFOeOVLDn5U2oVuCCr/Q1S5MSHCy7WfxFdRQx2tzdSvY/wAoPmVevlJ+Q4q02uqib4hshJct9hiYyrI7dRgKCfr+teT29wyeU+cD25p60fU7eylWJPtlm3JZOWQ/LqPkeKcsZdErJdnvEN5bymQq6nwz97tz/tW/2hBIodCCigkM3QEdTXm3wLrVgZbfTtXM8BjkEkJaUiN5OnnGOD6Z4+vN+1DQ4rtJ4w88AuBtfwpQOD149+h/3rFqjSwUF74txNHAHdRku8YJYA1Fa1dSai1taoWgtZIZGK5AO9egPyq1xIbeHw1hIIUeYMNx7c+9V6T4XtmvUlVZwiE74lk4bPOM9hQOiKsElNwS5VhEN58+cnsCf1/zrWt/F0Oi6XIkxa71GbzGIHyjtgn0z2qd1m40HRbFjfQAvIcrCGyz+3sPn+deV61fnVLye7kjiUSSb0RVHHGAB+H6ms3JJlqNiRu7y/hmkvrjMkrYJUcH1HuB2pX9h2389z+dElk8PlpFiHQEnmg/aof+8X+y39aWUvRWMfZCLMQu5slB1yprpWDLiZULH/xxj2rpYYVk2mPDcYbcMofatzW5ALx7ucDCLnPvipGLPBFglBj5HdXAR1Hlz+Hem1tR/EI5D04PT9K5kjXPIK++w/l6U8hUKvmTPiJkgcdqCEZGBV2HyNMfY5I1LxmMc4OWOCe3X1oi27ecnaFU8lmHI9etWpE0btbmKHiQF2J+9jOPrUtBbR3AWXxZJEPNIR2CtIF3RGXaHC5zkVIws0luqQspXPJi6kd6mT+DQWQW0S/vI8KePvdaCEhl86oo54O/A/Kj2tqZSGIGD0ZuafS3hgBkfG/sccCoyKSIvwAXwY5CexU0SKNz5fDyvo5rue9tYJCnjSs5II8vT8KxNRtwOUkI7AADP49qdsNAbtEtgpwqFhkAsf8AGlGuWHPh8eo5ru58a8k8TwmOOAFyce1Ce3MTASyxRH0dwD9KuL+kvYJ55HB/dEkHgkdqPHcO5KbPEx2IzgfPtTUCwgsmx52xxtOAPfJrWLhlKq0MCH7oxjOfxp5roSQNiUkwqlD6YzTUabHEhYI38JDYY+wxQVWCABrmTdJ1A68/L+tYJBOSUibipzY0iXj1vU/BMcki3EPRo7iNXB+ZIz+dOw/EV1CGWJEiRgAF8RnwfbPI/EnFQEEUpPnVUTGORzRFTJO4BcHqD296nNjxRdrX/iRqkLf+7tLOWPHQBlb65Oai9X/4i65dMy2zJaRsMBIQuce7Hn6YqtzW8K4e4vPDXOOWC8+lETTrT7/hM3PO7PT5Gll9HiRV5qNxO4Zh++DZMhcuT9cn866Ml3dsuY5VH8W0f1p6Yi3hZ/DhhOcLuzjt7deRRodyiH7bPh3OOVCBj2C85P608lQqF4bHPlJ3EHqwH6UT7APRf7IplpkVjvYBNowPukk9sHp/rpQ/Gj/6V1/c1OTKxREqVJ86I3QZVTyecY+v511L4Sx+fO3dgkNjj2pcvNAq7vBtZcDzTEKR74paW4t0gBluWlkzyIQcMOOeeMVSQrDS3SkvGsbFD0BBx8v0pG41CccWqYiAxhlz0/TrW5b6DP3HZTjO5sZHccdD055qctLy0+yrJHYwwxkAgykuT9cZ+lPr0LsrMk94+0+Irq/Tbjj29qYjefwD48bbtwCkrgOPYmpWTUbqd1iixCh4HhoPMe/QcUjJpc8sjSSSI5Zie+TTUkKhd/HjGVlEYbjAbP5DpRWu1S1W342Yw7oDubn1J4/zpj9lMF82R/5KQSf61ttJEa7stj1wAD+fFO0FMFHLtMX2bUGhiC7cP0AB4p1rlw259TjkC9Qo7fL8ufak/sKoQIj16gLnNDmsdvmWRSo5z0waWmPYWTVNzBnQNlyDvXylR/j9Kn9OltLmBXt44QxGCGXJB/3qtxwb9u85U+UbSM/64p2C3tpCsc4nznKBFOWx7de3UfhSdAWSOxjkBN3c3KIOggAX65/CtxaPpcsrC3niBA/5pJP65zSttHHuAVAjudq+PLtJ+vP1pxojuCyvAhx6ls+x5FS2Ogb28cKbY3QLnoAM/TOaQkMckmNoYg8knv8AKpYwwLhxuYnIIOCPp8qA00dvHy6LGTjLAL+Gamx0Jx2+X2R2pYgZO1On40x4M6KMCOMdw0gBA+VMT3zbOJFCkHLN/hmom51eBHMavNIwzvZVUbuenFAyRkt12sDcEuR91Ewfw3Zz+ArckFuOC0gyRyshOQD9Ofw6VHw6r4qrDZKzXDNtVWj3sw9lH4D2zTcrXw2Rmzmt0ddzNIdimPtxjoPxpbDQMPGkjJ4YLAEPuX73GOuCM9PXr3plvGLoLcNLuZmRnTOB6fPn8u1ItNPcLm3TezKCV8PAVeRkcj060S6uNQ05YktyZrqaIFsoAseCCwJHbtRQWHaxvUt1vJ1jijeRlTzb3JGc8e3y7VngwQAb0inky0gVhjk5AbI6/LrQ7kmYbZgRbrHl8R/d3EMwxjOTzx2pa6jkv1j3QwkhnVC5246lQpxjb04poB5XtYCFNozeJErqwQgJwPmBx056fOgfaZ/+iP72D+td3AgtRMJnQXDNv8FCG8JVOQGbp39O/TnIQ/ar/wAtv/er/WqWxMjtO1W5ilkdNgmAGJsHf5uozSt1O095IZURirEZI5PBOSfXNZWVaIZuy8MpEDbwlpVDFyvIPt6VIXVuizoDlgOAD0HGeKyspSGhtY0hVURRhmcH8DxURqt5cW05SGQqGQ5+tZWVMexvoQ/aV0xVfF45HQUlOzG43O7OxPVuaysrZIhsmNHV5tRtrXxpUjZWJKNg8ZPH0pm6hU2DXG595wT5jg8gcj8a3WVD7KXRH2sQubfxGdlJmRSFPHPU1KXVlFBcgoWwkRfBPBOO/wBBWVlKXYI3bWkCxbvDVmfacsoO3oeKPfTNa2JWPBOD5iOeCfTj8qysqPZTIgX91JEFeZivGAe2DS6OxjJJOFDMF7cVusqiSS0y2iupX8ZckKrZz6nFWm20WwhlhgeETqYWcmXBJIx3/wDsaysqWNDdmgFpazIAjPOFwigBcDII98+uaSuHM6SOfI8TxBWTg+bqc9zxxWVlQ+yvQ79nijggl8NWknjkeR2HJ24AHy9aDInmeNmZlAB8xzk+9ZWUMaMSyhMN7OoZJLVtsZU+r4JPqeKZawt7S8uQEMgtF3KJCfOdx+9jH5YrKymBARokv2O9dFM8xCk46ZHJHv257VP/AGC1/wCk396/9aysqgR//9k=" alt="Placeholder image" class="img-fluid">
+          </div>
+          <div class="col-md-4">
+            <h5>Audio</h5>
+            <audio controls style="width: 100%">
+              <source src="audio.mp3" type="audio/mpeg">
+              Your browser does not support audio.
+            </audio>
+          </div>
+          <div class="col-md-4">
+            <h5>Video</h5>
+            <video width="100%" controls>
+              <source src="video (2).mp4" type="video/mp4">
+              Your browser does not support video.
+            </video>
+          </div>
+        </div>
+      </div>
+    </div><br><br>
+      <!-- Example 5: Tables -->
+    <div class="example-box">
+      <h3 class="example-header">5. HTML Tables</h3>
+      <p>For displaying tabular data (not for page layout):</p>
+      
+      <pre><code>&lt;table&gt;
+  &lt;caption&gt;Monthly Savings&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Month&lt;/th&gt;
+      &lt;th&gt;Savings&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;January&lt;/td&gt;
+      &lt;td&gt;$100&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;February&lt;/td&gt;
+      &lt;td&gt;$150&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+      
+      <div class="live-demo">
+        <h4>Live Demo:</h4>
+        <table class="table">
+          <caption>Monthly Savings</caption>
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Savings</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>January</td>
+              <td>$100</td>
+            </tr>
+            <tr>
+              <td>February</td>
+              <td>$150</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div><br><br>
+   
+  
+
+ 
+    <div class="example-box">
+      <h3 class="example-header">6. Working Example: Simple "My Hobbies" page</h3>
+      
+      <p>Open <code>html_demo.html</code> or paste this code to see it in action.</p>
+
+      <pre><code class="language-html">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;My Hobbies&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+      &lt;h1&gt;My Hobbies&lt;/h1&gt;
+    &lt;/header&gt;
+    &lt;main&gt;
+      &lt;section&gt;
+        &lt;h2&gt;Hobby List&lt;/h2&gt;
+        &lt;ul&gt;
+          &lt;li&gt;Reading&lt;/li&gt;
+          &lt;li&gt;Cycling&lt;/li&gt;
+          &lt;li&gt;Photography&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/section&gt;
+    &lt;/main&gt;
+    &lt;footer&gt;© 2025&lt;/footer&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+      </code></pre>
+
+      <p><strong>Explanation:</strong> Uses semantic elements like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, and <code>&lt;section&gt;</code>. The list is in an unordered list <code>&lt;ul&gt;</code>.</p>
+    </section>
+
+    <section class="mt-4">
+      <h4>Accessibility tip</h4>
+      <p>Always include <code>lang</code>, <code>alt</code> for images, and proper headings order (h1 → h2 …).</p>
+    </section>
+  </main>
+
+    <footer >
+    <div class=" text-center">
+      <p class="mb-0">&copy; 2025 My Full Stack Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="note.js"></script>
+</body>
+</html>

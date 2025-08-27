@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>What is Full Stack Development?</title>
+   <link href="bootstrap.min nin.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"> <img src="image.png" height="35px" width="35px" ></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu2">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="navMenu2">
+        <ul class="navbar-nav ms-auto bg-dark ">
+          <li class="nav-item"><a class="nav-link active" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link " href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <h1 class="mb-4 text-center fw-bold"><i class="bi bi-stack"></i> Full Stack Development</h1>
+    <p class="lead text-center mb-5">
+      Full Stack Development combines <strong>frontend</strong> (user interface) and <strong>backend</strong> (server logic)
+      to create complete web applications. A full stack developer can work with all layers of the tech stack.
+    </p>
+
+    <!-- Enhanced Frontend & Backend Cards -->
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="example-box h-100">
+          <div class="text-center">
+            <i class="bi bi-palette tech-icon text-primary"></i>
+            <h4>Frontend (Client-Side)</h4>
+          </div>
+          <p>What users see and interact with:</p>
+          <ul>
+            <li><i class="bi bi-filetype-html text-info"></i> <strong>HTML</strong> - Page structure</li>
+            <li><i class="bi bi-filetype-css text-danger"></i> <strong>CSS</strong> - Styling and layout</li>
+            <li><i class="bi bi-filetype-js text-warning"></i> <strong>JavaScript</strong> - Interactive elements</li>
+            <li><i class="bi bi-phone"></i> <strong>Responsive Design</strong> - Works on all devices</li>
+          </ul>
+          
+          <!-- New Frontend Example -->
+          <div class="mt-3 p-3 bg-white border rounded">
+            <h5>Frontend Example: Interactive Button</h5>
+            <button id="colorBtn" class="btn btn-primary">Change Color</button>
+            <div id="colorBox" class="mt-2 p-3 border" style="height: 50px;"></div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-6">
+        <div class="example-box h-100">
+          <div class="text-center">
+            <i class="bi bi-server tech-icon text-success"></i>
+            <h4>Backend (Server-Side)</h4>
+          </div>
+          <p>The hidden processing:</p>
+          <ul>
+            <li><i class="bi bi-filetype-php"></i> <strong>Server Languages</strong> - Node.js, Python, PHP</li>
+            <li><i class="bi bi-database"></i> <strong>Databases</strong> - MySQL, MongoDB</li>
+            <li><i class="bi bi-plug"></i> <strong>APIs</strong> - Communication between frontend/backend</li>
+            <li><i class="bi bi-shield-lock"></i> <strong>Security</strong> - User authentication</li>
+          </ul>
+          
+          <!-- New Backend Example -->
+          <div class="mt-3 p-3 bg-white border rounded">
+            <h5>Backend Simulation: User Login</h5>
+            <div class="mb-3">
+              <label class="form-label">Username:</label>
+              <input type="text" id="username" class="form-control">
+            </div>
+            <button id="loginBtn" class="btn btn-success">Simulate Login</button>
+            <div id="loginResult" class="mt-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Enhanced Workflow Section -->
+    <div class="example-box mt-4">
+      <h3><i class="bi bi-kanban"></i> Full Stack Development Process</h3>
+      <div class="list-group">
+        <div class="list-group-item">
+          <i class="bi bi-filetype-html tech-icon"></i> <strong>1. Design UI</strong> - Create HTML/CSS templates
+        </div>
+        <div class="list-group-item">
+          <i class="bi bi-filetype-js tech-icon"></i> <strong>2. Add Interactivity</strong> - JavaScript functionality
+        </div>
+        <div class="list-group-item">
+          <i class="bi bi-server tech-icon"></i> <strong>3. Build Backend</strong> - Server-side logic and APIs
+        </div>
+        <div class="list-group-item">
+          <i class="bi bi-database tech-icon"></i> <strong>4. Database Integration</strong> - Store and retrieve data
+        </div>
+        <div class="list-group-item">
+          <i class="bi bi-cloud-upload tech-icon"></i> <strong>5. Deploy</strong> - Make it live on the web
+        </div>
+      </div>
+    </div>
+
+   
+          </div>
+
+    <!-- Enhanced Workflow Section -->
+    <div class="example-box mt-4">
+      <h2 class="section-title">Example Post System (Simulation of Full Stack)</h2>
+      <p>
+        This JavaScript example demonstrates a simple post system. 
+        <span class="text-primary">It simulates saving posts like a backend would, using <code >setTimeout()</code>.</span>
+        In a real full stack app, posts would be sent to a server and saved in a database.
+      </p>
+
+      <div class="mb-3">
+        <textarea id="postInput" class="form-control" rows="3" placeholder="Write something..."></textarea>
+        <button id="submitBtn" class="btn btn-primary mt-2">Post</button>
+      </div>
+
+      <div id="postContainer" class="mt-3">
+        <p>No posts yet</p>
+      </div>
+    </div>
+      
+    
+
+
+    <!-- Career Path Section -->
+    <div class="example-box mt-4">
+      <h3><i class="bi bi-briefcase"></i> Full Stack Career Path</h3>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5>Common Roles</h5>
+              <ul>
+                <li>Full Stack Developer</li>
+                <li>Web Application Developer</li>
+                <li>Software Engineer</li>
+                <li>DevOps Engineer</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5>Essential Skills</h5>
+              <ul>
+                <li>HTML/CSS/JavaScript</li>
+                <li>Backend programming (Node.js, Python, etc.)</li>
+                <li>Database management</li>
+                <li>Version control (Git)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    © 2025 My Full Stack Development Portfolio
+  </footer>
+
+  <!-- JavaScript for all interactive elements -->
+  <script>
+    // Frontend color changer
+    document.getElementById('colorBtn').addEventListener('click', function() {
+      const colors = ['#ff9999', '#99ff99', '#9999ff', '#ffff99'];
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      document.getElementById('colorBox').style.backgroundColor = randomColor;
+    });
+
+    // Backend login simulation
+    document.getElementById('loginBtn').addEventListener('click', function() {
+      const username = document.getElementById('username').value;
+      if (username) {
+        document.getElementById('loginResult').innerHTML = `
+          <div class="alert alert-success">
+            Welcome back, ${username}! (Simulated login success)
+          </div>
+        `;
+      } else {
+        document.getElementById('loginResult').innerHTML = `
+          <div class="alert alert-danger">
+            Please enter a username
+          </div>
+        `;
+      }
+    });
+
+   
+      
+      // Show loading state
+        document.getElementById("submitBtn").addEventListener("click", function() {
+      const postText = document.getElementById("postInput").value.trim();
+      if (!postText) return;
+      const container = document.getElementById("postContainer");
+      container.innerHTML = "<p><em>Saving your post...</em></p>";
+      setTimeout(function() {
+        const newPost = { id: Date.now(), content: postText, date: new Date().toLocaleString() };
+        const postHTML = `
+          <div class="card mb-2">
+            <div class="card-body">
+              <p>${newPost.content}</p>
+              <small class="text-muted">Posted: ${newPost.date}</small>
+            </div>
+          </div>`;
+        if (container.innerHTML.includes("No posts yet") || container.innerHTML.includes("Saving")) {
+          container.innerHTML = postHTML;
+        } else {
+          container.innerHTML = postHTML + container.innerHTML;
+        }
+        document.getElementById("postInput").value = "";
+      }, 800);
+    });
+  </script>
+</body>
+</html>
